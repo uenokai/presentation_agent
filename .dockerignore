@@ -1,0 +1,22 @@
+# Docker build
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project specifics
+output/audio/*
+!output/audio/ja/.gitkeep
+!output/audio/en/.gitkeep
+docs/*.pptx
+.git
+.gitignore
+.pytest_cache
+tests/

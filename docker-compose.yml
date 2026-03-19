@@ -1,0 +1,11 @@
+services:
+  audio-agent:
+    build: .
+    volumes:
+      - ./.env:/app/.env
+      - ./docs:/app/docs
+      - ./output:/app/output
+      - ./src:/app/src
+    environment:
+      - PYTHONUNBUFFERED=1
+    # --rm flag is usually specified at runtime: docker compose run --rm audio-agent ...
